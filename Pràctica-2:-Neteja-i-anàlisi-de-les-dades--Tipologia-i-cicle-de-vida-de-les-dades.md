@@ -5,3 +5,6 @@
 ### Pràctica 2: Neteja i anàlisi de les dades
 
 **CONTINGUTS DE L'ENTREGA**
+
+* red_wine_clean.csv
+* winequality-red.csv
