@@ -6,7 +6,7 @@
 
 **CONTINGUTS DE L'ENTREGA**
 
-* PDF: Document en format pdf amb les respostes de les preguntes
-* RMD: Codi i execució del mateix. 
-* red_wine_clean.csv: Fitxer original de dades
-* winequality-red.csv: Fitxer amb les dades finals analitzades
+* Pra_MP_AG_Neteja_Dades.PDF: Document en format .pdf amb les respostes de les preguntes.
+* Pra_MP_AG_Neteja_Dades.Rmd: Codi amb R i execució amb els resultats i gràfiques obtingudes. 
+* red_wine_clean.csv: Fitxer original de dades.
+* winequality-red.csv: Fitxer amb les dades finals analitzades.
